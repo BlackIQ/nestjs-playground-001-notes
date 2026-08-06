@@ -3,7 +3,7 @@ import { IsString, IsNotEmpty, IsOptional, Length } from 'class-validator';
 export class CreateNoteDto {
   @IsNotEmpty()
   @IsString()
-  @length(1, 10)
+  @Length(1, 10)
   title: string;
 
   @IsOptional()
