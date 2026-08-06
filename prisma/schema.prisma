@@ -6,3 +6,12 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+model Note {
+  id         String  @id @default(uuid())
+  title      String
+  short      String?
+  content    String
+  isPinned   Boolean @default(false)
+  isArchived Boolean @default(false)
+}
