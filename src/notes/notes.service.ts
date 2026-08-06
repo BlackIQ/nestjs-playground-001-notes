@@ -1,9 +1,12 @@
 import { Injectable } from '@nestjs/common';
 import { CreateNoteDto } from './dto/create-note.dto.js';
 import { UpdateNoteDto } from './dto/update-note.dto.js';
+import { PrismaService } from '../prisma/prisma.service.js';
 
 @Injectable()
 export class NotesService {
+  constructor(private prisma: PrismaService) {}
+
   create(createNoteDto: CreateNoteDto) {
     return 'This action adds a new note';
   }
