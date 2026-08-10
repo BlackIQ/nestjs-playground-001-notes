@@ -1,5 +1,5 @@
 {
-  "name": "notes-api",
+  "name": "playground-nestjs-001-notes",
   "version": "0.0.1",
   "description": "",
   "type": "module",
@@ -8,6 +8,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "build": "nest build",
+    "postinstall": "prisma generate",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "start": "nest start",
     "start:dev": "nest start --watch",
